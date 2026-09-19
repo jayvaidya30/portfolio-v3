@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
 import { SubPage } from "@/components/sub-page";
 import { SkillsSection } from "@/components/sections/skills";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Skills | Jay Vaidya",
+export const metadata = pageMetadata({
+  title: "Skills",
   description:
     "Languages, frameworks, and tools Jay Vaidya works with: TypeScript, React, Next.js, Node.js, AWS, Docker, and more.",
-};
+  path: "/skills",
+});
 
 export default function SkillsPage() {
   return (

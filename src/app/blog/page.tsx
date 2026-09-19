@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
 import { SubPage } from "@/components/sub-page";
 import { BlogSection } from "@/components/sections/blog";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Blog | Jay Vaidya",
+export const metadata = pageMetadata({
+  title: "Blog",
   description:
     "Notes on Next.js, Node.js, Docker, AWS, and realtime systems by Jay Vaidya.",
-};
+  path: "/blog",
+});
 
 export default function BlogPage() {
   return (

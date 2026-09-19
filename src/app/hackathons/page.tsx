@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
 import { SubPage } from "@/components/sub-page";
 import { HackathonsSection } from "@/components/sections/hackathons";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Hackathons | Jay Vaidya",
+export const metadata = pageMetadata({
+  title: "Hackathons",
   description:
     "Hackathons and education: RIFT'26, Gemini 3 / Google DeepMind, and BCS at Savitribai Phule Pune University.",
-};
+  path: "/hackathons",
+});
 
 export default function HackathonsPage() {
   return (

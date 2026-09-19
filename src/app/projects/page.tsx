@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
 import { SubPage } from "@/components/sub-page";
 import { ProjectsSection } from "@/components/sections/projects";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Projects | Jay Vaidya",
+export const metadata = pageMetadata({
+  title: "Projects",
   description:
     "Things Jay Vaidya has built: realtime collaboration, fraud detection, and client websites.",
-};
+  path: "/projects",
+});
 
 export default function ProjectsPage() {
   return (

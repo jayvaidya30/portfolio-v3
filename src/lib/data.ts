@@ -16,6 +16,7 @@ export type Experience = {
   role: string;
   period: string;
   location: string;
+  logo?: string;
   highlights: string[];
 };
 
@@ -25,6 +26,7 @@ export const experience: Experience[] = [
     role: "Full Stack & Integrations Engineer",
     period: "Sep 2026 - Present",
     location: "Remote",
+    logo: "/vyrix_logo.jpeg",
     highlights: [
       "Build and integrate product features across the stack, spanning **React** interfaces, **Electron** applications, and **Node.js** backends.",
       "Own integrations across **REST APIs, LLM providers, authentication, and cloud services**, shipping features end to end.",
@@ -35,6 +37,7 @@ export const experience: Experience[] = [
     role: "Full Stack & DevOps Engineer",
     period: "Mar 2026 - Jul 2026",
     location: "Remote",
+    logo: "/kharedo_logo.jpeg",
     highlights: [
       "Built and maintained a production e-commerce platform spanning **20+ core business modules** across backend APIs, frontend workflows, seller operations, authentication, and infrastructure.",
       "Optimized backend logic, API responses, database queries, and Next.js rendering, making core workflows **~40% faster** on the backend and **17-62% faster** on the frontend.",

@@ -44,7 +44,7 @@ export function Dock() {
                 <a
                   href={href}
                   target={href.startsWith("mailto:") ? undefined : "_blank"}
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   aria-label={label}
                   data-tip={label}
                   className="dock-icon dock-tip flex items-center justify-center"

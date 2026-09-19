@@ -1,11 +1,9 @@
 import Image from "next/image";
 import { Reveal } from "@/components/reveal";
-import { ExternalLink, InlineChip } from "@/components/rich-text";
+import { ExternalLink, InlineChip, InlineLogo } from "@/components/rich-text";
 import { profile } from "@/lib/data";
 
 const chips = {
-  vyrix: "linear-gradient(135deg, #8b5cf6, #ec4899)",
-  kharedo: "linear-gradient(135deg, #f59e0b, #dc2626)",
   drawly: "linear-gradient(135deg, #6366f1, #8b5cf6)",
   fraudEx: "linear-gradient(135deg, #10b981, #0d9488)",
   assetFlow: "linear-gradient(135deg, #0ea5e9, #2563eb)",
@@ -47,7 +45,7 @@ export function Intro() {
             <p>
               I&apos;m currently a Full Stack &amp; Integrations Engineer at{" "}
               <ExternalLink href="https://www.linkedin.com/in/jayvaidya30">
-                <InlineChip letter="V" gradient={chips.vyrix} />
+                <InlineLogo src="/vyrix_logo.jpeg" />
                 Vyrix
               </ExternalLink>
               , building and integrating product features across{" "}
@@ -59,7 +57,7 @@ export function Intro() {
             <p>
               Before that, I worked at{" "}
               <ExternalLink href="https://www.linkedin.com/in/jayvaidya30">
-                <InlineChip letter="K" gradient={chips.kharedo} />
+                <InlineLogo src="/kharedo_logo.jpeg" />
                 Kharedo
               </ExternalLink>{" "}
               as a Full Stack &amp; DevOps Engineer, shipping a production e-commerce

@@ -6,7 +6,8 @@ import { Clock } from "@/components/clock";
 import { Dock } from "@/components/dock";
 import { SceneBackground } from "@/components/scene-background";
 import { RichText } from "@/components/rich-text";
-import { posts } from "@/lib/data";
+import { posts, profile } from "@/lib/data";
+import { blogPostJsonLd, jsonLdScript, toIsoDate } from "@/lib/seo";
 
 export async function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
@@ -19,12 +20,36 @@ export async function generateMetadata(
   const post = posts.find((p) => p.slug === slug);
 
   if (!post) {
-    return { title: "Post not found | Jay Vaidya" };
+    return {
+      title: "Post not found",
+      robots: { index: false, follow: false },
+    };
   }
 
+  const description =
+    post.excerpt || `${post.title} — notes by ${profile.name}.`;
+  const publishedTime = toIsoDate(post.date);
+
   return {
-    title: `${post.title} | Jay Vaidya`,
-    description: post.excerpt,
+    title: post.title,
+    description,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      title: `${post.title} | ${profile.name}`,
+      description,
+      url: `/blog/${post.slug}`,
+      siteName: profile.name,
+      locale: "en_US",
+      type: "article",
+      publishedTime,
+      authors: [profile.name],
+      tags: post.tags,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${post.title} | ${profile.name}`,
+      description,
+    },
   };
 }
 
@@ -76,6 +101,13 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
             {post.tags.join(" · ")}
           </p>
         </header>
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: jsonLdScript(blogPostJsonLd(post)),
+          }}
+        />
 
         <article className="flex flex-col gap-4">
           {post.content.map((paragraph, index) => (

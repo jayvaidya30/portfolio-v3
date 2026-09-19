@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 export function RichText({ text }: { text: string }) {
@@ -41,6 +42,20 @@ export function InlineChip({
     >
       {letter}
     </span>
+  );
+}
+
+export function InlineLogo({ src }: { src: string }) {
+  return (
+    <Image
+      src={src}
+      alt=""
+      aria-hidden
+      width={24}
+      height={24}
+      loading="eager"
+      className="mr-1 inline-block h-[1.1em] w-[1.1em] translate-y-[0.12em] rounded-[0.25em] object-cover"
+    />
   );
 }
 

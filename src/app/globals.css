@@ -343,6 +343,13 @@ body {
   animation: bob 3.4s ease-in-out infinite;
 }
 
+@media (scripting: none) {
+  .reveal-view {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal-mount {
     animation: none;
