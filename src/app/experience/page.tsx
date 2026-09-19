@@ -5,7 +5,7 @@ import { ExperienceSection } from "@/components/sections/experience";
 export const metadata: Metadata = {
   title: "Experience | Jay Vaidya",
   description:
-    "Work experience of Jay Vaidya, full stack engineering at Kharedo.",
+    "Work experience of Jay Vaidya — full stack and integrations engineering at Vyrix and Kharedo.",
 };
 
 export default function ExperiencePage() {

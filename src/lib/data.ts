@@ -21,6 +21,16 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    company: "Vyrix",
+    role: "Full Stack & Integrations Engineer",
+    period: "Sep 2026 - Present",
+    location: "Remote",
+    highlights: [
+      "Build and integrate product features across the stack, spanning **React** interfaces, **Electron** applications, and **Node.js** backends.",
+      "Own integrations across **REST APIs, LLM providers, authentication, and cloud services**, shipping features end to end.",
+    ],
+  },
+  {
     company: "Kharedo",
     role: "Full Stack & DevOps Engineer",
     period: "Mar 2026 - Jul 2026",

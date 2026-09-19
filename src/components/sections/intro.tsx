@@ -4,6 +4,7 @@ import { ExternalLink, InlineChip } from "@/components/rich-text";
 import { profile } from "@/lib/data";
 
 const chips = {
+  vyrix: "linear-gradient(135deg, #8b5cf6, #ec4899)",
   kharedo: "linear-gradient(135deg, #f59e0b, #dc2626)",
   drawly: "linear-gradient(135deg, #6366f1, #8b5cf6)",
   fraudEx: "linear-gradient(135deg, #10b981, #0d9488)",
@@ -44,7 +45,19 @@ export function Intro() {
               products that stay fast, stable, and maintainable in production.
             </p>
             <p>
-              Most recently I worked at{" "}
+              I&apos;m currently a Full Stack &amp; Integrations Engineer at{" "}
+              <ExternalLink href="https://www.linkedin.com/in/jayvaidya30">
+                <InlineChip letter="V" gradient={chips.vyrix} />
+                Vyrix
+              </ExternalLink>
+              , building and integrating product features across{" "}
+              <strong className="font-semibold text-white">React</strong> interfaces,{" "}
+              <strong className="font-semibold text-white">Electron</strong> applications,
+              and <strong className="font-semibold text-white">Node.js</strong> backends
+              — spanning APIs, LLM integrations, authentication, and cloud services.
+            </p>
+            <p>
+              Before that, I worked at{" "}
               <ExternalLink href="https://www.linkedin.com/in/jayvaidya30">
                 <InlineChip letter="K" gradient={chips.kharedo} />
                 Kharedo
