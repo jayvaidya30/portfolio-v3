@@ -24,7 +24,7 @@ export default function Home() {
       <div className="mt-[clamp(64px,12vh,128px)] mb-[clamp(52px,9vh,96px)]">
         <div className="max-w-[25em] space-y-[0.55em] font-serif text-[clamp(23px,2.7vw,31px)] leading-[1.32] tracking-[-0.014em] text-pretty">
           <p>Hi, I’m Jay. I’m a software engineer in Mumbai, building a stock trading platform at PCS.</p>
-          <p>I also run <Peek href="https://ezibuilds.com" shot="ezibuilds">EziBuilds</Peek>, a small studio, and I’m finishing a computer science degree in Pune.</p>
+          <p>I also run <Peek href="https://ezibuilds.com" shot="ezibuilds">EziBuilds</Peek>, a small studio that makes digital products for startups.</p>
         </div>
         <div className="mt-7 -ml-1"><Signature /></div>
       </div>
