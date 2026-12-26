@@ -1,13 +1,5 @@
-import type { MetadataRoute } from "next";
-import { siteUrl } from "@/lib/seo";
+import type { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: `${siteUrl}/sitemap.xml`,
-    host: siteUrl,
-  };
+  return { rules: { userAgent: '*', allow: '/' }, sitemap: 'https://jayvaidya.site/sitemap.xml' };
 }

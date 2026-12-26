@@ -1,12 +1,11 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
+import { fileURLToPath } from 'node:url';
 
-const nextConfig: NextConfig = {
+const config: NextConfig = {
   poweredByHeader: false,
-  images: {
-    formats: ["image/avif", "image/webp"],
-    qualities: [60, 75],
-    minimumCacheTTL: 2678400,
-  },
+  turbopack: { root: fileURLToPath(new URL('.', import.meta.url)) },
+  // Pages from the previous version of the site now live on the home page
+  redirects: async () =>
+    ['/projects', '/experience', '/skills', '/hackathons', '/blog', '/blog/:slug'].map((source) => ({ source, destination: '/', permanent: false })),
 };
-
-export default nextConfig;
+export default config;
